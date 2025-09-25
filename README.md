@@ -1,70 +1,69 @@
-# Getting Started with Create React App
+# 📦 Shipping Box App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A single-page web application built with **React** and **Material-UI** for managing and tracking shipping boxes. Users can add new boxes with details such as receiver name, weight, color, and destination. The application then calculates the shipping cost for each box and displays the total list in a clean, responsive format.
 
-## Available Scripts
+> 💾 All data is stored in your browser's local storage, so your box list remains available even after refreshing the page.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## ✨ Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Add Boxes**  
+  Easily add new shipping boxes with a simple, form-based interface.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **Auto-Calculated Shipping Costs**  
+  Shipping costs are automatically calculated based on the weight and destination.
 
-### `npm test`
+- **Responsive Design**  
+  The app adapts seamlessly to different screen sizes, providing an optimal experience on both desktop and mobile devices.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Local Storage Persistence**  
+  All added boxes are saved in your browser's local storage, so your data is safe and won't disappear on refresh.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🧰 Technologies Used
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **React** – A JavaScript library for building user interfaces  
+- **Material-UI (MUI)** – A popular React UI framework for sleek and responsive components  
+- **JavaScript (ES6+)** – Core programming language  
+- **HTML5 & CSS3** – For structure and styling of the app
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🛠️ Setup and Installation
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Follow these steps to run the project locally:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 1. Clone the repository
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+git clone <>
+```
+### 2. Navigate to the project directory
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+cd shipping-box-app
+```
+### 3. Install the dependencies
 
-## Learn More
+```bash
+npm install
+```
+### 4. Run the application
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm start
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+This command will start the development server, and the application will be available at `http://localhost:3000`.
 
-### Code Splitting
+## Usage
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+* Navigate to the "Add Box" tab to input the details for a new shipping box.
 
-### Analyzing the Bundle Size
+* Fill in the required fields and click "Save Box" to add it to your list.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+* Switch to the "List Boxes" tab to view all the boxes you have added, along with their details and calculated shipping costs.
 
-### Making a Progressive Web App
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
