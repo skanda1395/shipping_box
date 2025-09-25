@@ -31,7 +31,6 @@ const App = () => {
   
   const [view, setView] = useState('form');
 
-  // This useEffect hook is now solely responsible for saving data.
   useEffect(() => {
     localStorage.setItem('shippingBoxes', JSON.stringify(boxes));
   }, [boxes]);

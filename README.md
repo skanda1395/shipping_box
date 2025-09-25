@@ -1,8 +1,6 @@
 # 📦 Shipping Box App
 
-A single-page web application built with **React** and **Material-UI** for managing and tracking shipping boxes. Users can add new boxes with details such as receiver name, weight, color, and destination. The application then calculates the shipping cost for each box and displays the total list in a clean, responsive format.
-
-> 💾 All data is stored in your browser's local storage, so your box list remains available even after refreshing the page.
+A single-page web application built with **React** and **Material-UI** for managing and tracking shipping boxes. Users can add new boxes with details such as receiver name, weight, color, and destination. The application then calculates the shipping cost for each box and displays the total list in a clean, responsive format. All data is stored in your browser's local storage, so your box list remains available even after refreshing the page.
 
 ---
 
@@ -38,12 +36,12 @@ Follow these steps to run the project locally:
 ### 1. Clone the repository
 
 ```bash
-git clone <>
+git clone <REPO_URL>
 ```
 ### 2. Navigate to the project directory
 
 ```bash
-cd shipping-box-app
+cd <APP_FOLDER>
 ```
 ### 3. Install the dependencies
 
